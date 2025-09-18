@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "polimorfismo_OVERLOAD OVERRIDE", "polimorfismo_OVERLOAD OVERRIDE\polimorfismo_OVERLOAD OVERRIDE.csproj", "{E01DEDC1-1FA2-48B0-9645-6E0C9A688ACC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P.O.O", "P.O.O\P.O.O.csproj", "{02E8F548-4CDC-436F-9AE1-308AB769DA56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P.O.O.3", "P.O.O.3\P.O.O.3.csproj", "{240DB4C6-0414-4752-A5B5-B0AFC4C8E44A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P.O.O.4", "P.O.O.4\P.O.O.4.csproj", "{3A904D62-661C-4094-AA0B-087CBBB8FDF5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E01DEDC1-1FA2-48B0-9645-6E0C9A688ACC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E01DEDC1-1FA2-48B0-9645-6E0C9A688ACC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E01DEDC1-1FA2-48B0-9645-6E0C9A688ACC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E01DEDC1-1FA2-48B0-9645-6E0C9A688ACC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02E8F548-4CDC-436F-9AE1-308AB769DA56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02E8F548-4CDC-436F-9AE1-308AB769DA56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02E8F548-4CDC-436F-9AE1-308AB769DA56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02E8F548-4CDC-436F-9AE1-308AB769DA56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{240DB4C6-0414-4752-A5B5-B0AFC4C8E44A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{240DB4C6-0414-4752-A5B5-B0AFC4C8E44A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{240DB4C6-0414-4752-A5B5-B0AFC4C8E44A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{240DB4C6-0414-4752-A5B5-B0AFC4C8E44A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A904D62-661C-4094-AA0B-087CBBB8FDF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A904D62-661C-4094-AA0B-087CBBB8FDF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A904D62-661C-4094-AA0B-087CBBB8FDF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A904D62-661C-4094-AA0B-087CBBB8FDF5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9CC9C762-BEAD-4181-B6C1-7FD8764FE352}
+	EndGlobalSection
+EndGlobal
